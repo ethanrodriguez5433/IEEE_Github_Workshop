@@ -1,13 +1,13 @@
-Hi my name is:
+Hi my name is: Andrea 
 
-I am majoring in: 
+I am majoring in: Physics 
 
-Today's date is:
+Today's date is: 10/16
 
 On a scale from (1-5)
 the level I am enjoying 
-this workshop is: 
+this workshop is: 3.5
 
 I would attend an
-intermediate Git workshop (Y/N): 
+intermediate Git workshop (Y/N):Y 
 
